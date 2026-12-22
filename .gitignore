@@ -1,3 +1,6 @@
 .env
 node_modules/
 *.prompt.txt
+
+# Working notes stay on this PC (this repo is public)
+CLAUDE.md
